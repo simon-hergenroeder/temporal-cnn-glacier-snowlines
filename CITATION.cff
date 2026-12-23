@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or the result tables, please cite the thesis."
+title: "Temporal-context CNN segmentation of Alpine glacier surfaces in Sentinel-2 time series"
+type: software
+authors:
+  - family-names: "Hergenröder"
+    given-names: "Simon"
+license: MIT
+keywords:
+  - glacier
+  - snow line altitude
+  - accumulation area ratio
+  - Sentinel-2
+  - U-Net
+  - temporal context
+preferred-citation:
+  type: thesis
+  thesis-type: "Bachelor's thesis"
+  title: "Zeitkontextbasierte Segmentierung alpiner Gletscheroberflächen in Sentinel-2-Zeitreihen mittels CNN"
+  authors:
+    - family-names: "Hergenröder"
+      given-names: "Simon"
+  institution:
+    name: "Friedrich-Alexander-Universität Erlangen-Nürnberg, Institut für Geographie"

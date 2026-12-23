@@ -1,0 +1,32 @@
+# Secrets and local settings - never commit
+opentopo_key.txt
+local_paths.json
+.env
+
+# Satellite data, elevation models, training tiles and model weights: too large for GitHub (see README)
+data/
+models/
+*.tif
+*.npy
+*.pt
+
+# Large or intermediate results that the notebooks write again when needed
+results/figures/
+results/final/masks/
+results/final/szenen_*.csv
+results/rgb_cache/
+results/reflektanz_cache/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

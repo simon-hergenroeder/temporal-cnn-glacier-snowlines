@@ -1,0 +1,88 @@
+{
+  "version": "v4b",
+  "part": 2,
+  "exclusion": "v2",
+  "seed": 42,
+  "n_prev": 3,
+  "n_next": 0,
+  "include_gaps": false,
+  "haze_prob": 0.15,
+  "haze_kwargs": null,
+  "veil_prob": 0.0,
+  "physical_scale": false,
+  "num_channels": 7,
+  "n_epochs": 30,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "folds": {
+    "geom_17125": {
+      "best_val_loss": 0.09882489969267656,
+      "best_epoch": 19,
+      "val_glaciers": [
+        "geom_16446",
+        "geom_3549"
+      ],
+      "minutes": 27.4,
+      "model_path": "/kaggle/working/temporal_v4b_holdout_geom_17125.pt"
+    },
+    "geom_3548": {
+      "best_val_loss": 0.09976127841754963,
+      "best_epoch": 27,
+      "val_glaciers": [
+        "geom_16446",
+        "geom_3549"
+      ],
+      "minutes": 26.8,
+      "model_path": "/kaggle/working/temporal_v4b_holdout_geom_3548.pt"
+    },
+    "geom_3549": {
+      "best_val_loss": 0.1089004847407341,
+      "best_epoch": 10,
+      "val_glaciers": [
+        "geom_16446"
+      ],
+      "minutes": 26.5,
+      "model_path": "/kaggle/working/temporal_v4b_holdout_geom_3549.pt"
+    },
+    "geom_5552": {
+      "best_val_loss": 0.11016031276238591,
+      "best_epoch": 25,
+      "val_glaciers": [
+        "geom_16446",
+        "geom_3549"
+      ],
+      "minutes": 25.6,
+      "model_path": "/kaggle/working/temporal_v4b_holdout_geom_5552.pt"
+    },
+    "geom_6637": {
+      "best_val_loss": 0.09881534848950412,
+      "best_epoch": 24,
+      "val_glaciers": [
+        "geom_16446",
+        "geom_3549"
+      ],
+      "minutes": 26.3,
+      "model_path": "/kaggle/working/temporal_v4b_holdout_geom_6637.pt"
+    },
+    "geom_7476": {
+      "best_val_loss": 0.09909984861549578,
+      "best_epoch": 15,
+      "val_glaciers": [
+        "geom_16446",
+        "geom_3549"
+      ],
+      "minutes": 25.9,
+      "model_path": "/kaggle/working/temporal_v4b_holdout_geom_7476.pt"
+    },
+    "geom_9955": {
+      "best_val_loss": 0.1032449461911854,
+      "best_epoch": 23,
+      "val_glaciers": [
+        "geom_16446",
+        "geom_3549"
+      ],
+      "minutes": 28.0,
+      "model_path": "/kaggle/working/temporal_v4b_holdout_geom_9955.pt"
+    }
+  }
+}

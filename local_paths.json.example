@@ -1,0 +1,8 @@
+{
+  "scenes_dir": "D:/glacier_data/scenes",
+  "dem_dir": "D:/glacier_data/dem",
+  "patches_dir": "D:/glacier_data/patches",
+  "models_dir": "D:/glacier_data/models",
+  "manual_reference_dir": "D:/glacier_data/manual_reference",
+  "results_dir": "D:/glacier_data/results"
+}

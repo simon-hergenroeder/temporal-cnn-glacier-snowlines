@@ -1,0 +1,25 @@
+{
+  "datum": "2026-10-22T22:39",
+  "device": "cpu",
+  "hauptmodell": "v4c LOGO",
+  "ersatzmodell": "v4b LOGO",
+  "cfg_main": {
+    "n_prev": 1,
+    "n_next": 1,
+    "gaps": true
+  },
+  "cfg_fallback": {
+    "n_prev": 3,
+    "n_next": 0,
+    "gaps": false
+  },
+  "max_gap_days": 72,
+  "ausschlussliste": "v2",
+  "n_ausschluss": 171,
+  "sla_band": {
+    "band_m": 10,
+    "schwelle": 0.5,
+    "n_bestaetigung": 3,
+    "min_pixel": 10
+  }
+}
