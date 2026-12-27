@@ -337,4 +337,7 @@ def save(fig, name, folder=None):
     folder.mkdir(parents=True, exist_ok=True)
     for ext in ("svg", "png"):
         fig.savefig(folder / f"{name}.{ext}")
+        # Keep the layout of the first drawing: the automatic layout would otherwise be computed
+        # again and could shrink e.g. a colour bar a little more in every further output
+        fig.set_layout_engine("none")
     print(f"saved: {folder / name}.svg/.png")
